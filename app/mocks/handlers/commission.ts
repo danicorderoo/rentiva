@@ -3,21 +3,30 @@ import { nowISO } from "../db";
 import type { MockHandler } from "../registry";
 
 export const commissionHandlers: Record<string, MockHandler> = {
-  GetMonthlyComissions: (vars, { db }) => {
-    const { year, month } = vars;
-    const total = db.commissions
-      .filter((commission: any) => {
-        const fecha = new Date(commission.fecha);
-        return (
-          fecha.getFullYear() === year && fecha.getMonth() + 1 === month
+  // El dashboard espera una LISTA de agregados mensuales (mapea y grafica
+  // los últimos 6): se devuelven los 12 meses hasta el mes actual.
+  GetMonthlyComissions: (_vars, { db }) => {
+    const now = new Date();
+    const months: { year: number; month: number; total: number }[] = [];
+    for (let offset = 11; offset >= 0; offset--) {
+      const date = new Date(now.getFullYear(), now.getMonth() - offset, 1);
+      const year = date.getFullYear();
+      const month = date.getMonth() + 1;
+      const total = db.commissions
+        .filter((commission: any) => {
+          const fecha = new Date(commission.fecha);
+          return (
+            fecha.getFullYear() === year && fecha.getMonth() + 1 === month
+          );
+        })
+        .reduce(
+          (sum: number, commission: any) =>
+            sum + (commission.amountCommission ?? 0),
+          0,
         );
-      })
-      .reduce(
-        (sum: number, commission: any) =>
-          sum + (commission.amountCommission ?? 0),
-        0,
-      );
-    return { year, month, total };
+      months.push({ year, month, total });
+    }
+    return months;
   },
 
   Comissions: (vars, { db }) => {

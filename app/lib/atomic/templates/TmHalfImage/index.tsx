@@ -1,4 +1,4 @@
-﻿import { Swiper, SwiperSlide } from "swiper/react";
+import { Swiper, SwiperSlide } from "swiper/react";
 // Import Swiper styles
 import "swiper/css";
 import "swiper/css/pagination";
@@ -22,43 +22,45 @@ export default function TmHalfImage(props: TmHalfImageProps) {
         >
           <SwiperSlide>
             <img
-              src="/images/logo-rentiva.svg"
+              src="/images/logo-rentiva-light.svg"
               alt="logo"
               className="w-28 h-7 absolute top-10 left-10"
             />
             <img
               src="/images/login-2.svg"
-              alt="RG"
+              alt="Rentiva"
               className="imgSwiper"
             />
           </SwiperSlide>
           <SwiperSlide>
             <img
-              src="/images/logo-rentiva.svg"
+              src="/images/logo-rentiva-light.svg"
               alt="logo"
               className="w-28 h-7 absolute top-10 left-10"
             />
             <img
               src="/images/login-1.svg"
-              alt="RG"
+              alt="Rentiva"
               className="imgSwiper"
             />
           </SwiperSlide>
           <SwiperSlide>
             <img
-              src="/images/logo-rentiva.svg"
+              src="/images/logo-rentiva-light.svg"
               alt="logo"
               className="w-28 h-7 absolute top-10 left-10"
             />
             <img
               src="/images/login-3.svg"
-              alt="RG"
+              alt="Rentiva"
               className="imgSwiper"
             />
           </SwiperSlide>
         </Swiper>
       </div>
-      <div className="w-[50%] h-full overflow-y-auto">{props.children}</div>
+      <div className="w-[50%] h-full login-scroll py-4 pr-2">
+        {props.children}
+      </div>
     </div>
   );
 }
