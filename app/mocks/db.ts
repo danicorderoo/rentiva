@@ -7,7 +7,7 @@ import { seedDemoDb } from "./seeds";
 
 // Subir la versión invalida los snapshots guardados de sesiones anteriores
 // (p.ej. cuando cambia la forma de los seeds).
-export const DEMO_DB_VERSION = 1;
+export const DEMO_DB_VERSION = 2;
 
 const STORAGE_KEY = "demoDb";
 
