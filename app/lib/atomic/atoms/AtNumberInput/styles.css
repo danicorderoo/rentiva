@@ -1,0 +1,7 @@
+.custom-number-input * {
+    outline: none;
+}
+
+.custom-number-input {
+    --accent-color: inherit;
+}

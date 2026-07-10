@@ -1,0 +1,81 @@
+@import "./global.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Cuerpo: Plus Jakarta Sans (variable, 200–800) ───────────────────────── */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/Plus_Jakarta_Sans/PlusJakartaSans-Variable.ttf")
+    format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/fonts/Plus_Jakarta_Sans/PlusJakartaSans-VariableItalic.ttf")
+    format("truetype");
+  font-weight: 200 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ── Títulos: Fraunces (serif display variable, OFL — self-hosted) ────────── */
+@font-face {
+  font-family: "Fraunces";
+  src: url("/fonts/Fraunces/Fraunces-Variable-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  @apply bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+[data-slot="dropdown-item"]:hover {
+  background-color: var(--light-neutral7);
+  color: var(--light-blue1);
+}
+
+/* Scrollbar personalizado disponible globalmente (antes sólo se cargaba
+   junto al template TmHalfImage). El contenedor define su propia altura
+   y overflow; esta clase sólo estiliza la barra. */
+.custom-scrollbar {
+  scrollbar-color: #bae6fd #f3f4f6;
+  scrollbar-width: thin;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: #f3f4f6;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #93c5fd;
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #3b82f6;
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+npm run create-index
+git add app/lib .
+# npm run update-version -- --auto --minor 

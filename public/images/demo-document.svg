@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="620" viewBox="0 0 480 620">
+  <rect width="480" height="620" rx="12" fill="#EFF9F6"/>
+  <rect x="40" y="48" width="400" height="524" rx="8" fill="#ffffff" stroke="#CDEAE4" stroke-width="2"/>
+  <rect x="72" y="92" width="180" height="18" rx="4" fill="#2A8C8A"/>
+  <rect x="72" y="132" width="336" height="10" rx="3" fill="#CDEAE4"/>
+  <rect x="72" y="156" width="336" height="10" rx="3" fill="#CDEAE4"/>
+  <rect x="72" y="180" width="240" height="10" rx="3" fill="#CDEAE4"/>
+  <rect x="72" y="228" width="336" height="10" rx="3" fill="#E5F2EE"/>
+  <rect x="72" y="252" width="336" height="10" rx="3" fill="#E5F2EE"/>
+  <rect x="72" y="276" width="288" height="10" rx="3" fill="#E5F2EE"/>
+  <rect x="72" y="324" width="336" height="10" rx="3" fill="#E5F2EE"/>
+  <rect x="72" y="348" width="200" height="10" rx="3" fill="#E5F2EE"/>
+  <rect x="72" y="480" width="120" height="36" rx="6" fill="#0B3C3D"/>
+  <text x="240" y="560" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#5FB3AC">Documento de ejemplo — modo demo</text>
+</svg>

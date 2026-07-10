@@ -1,0 +1,193 @@
+export enum Color {
+  // Primary
+  Blue1 = "blue1",
+  Blue2 = "blue2",
+  Blue3 = "blue3",
+  Blue4 = "blue4",
+  Blue5 = "blue5",
+  Blue6 = "blue6",
+  Blue7 = "blue7",
+  Blue8 = "blue8",
+
+  //Secondary
+  Green1 = "green1",
+  Green2 = "green2",
+  Green3 = "green3",
+  Green4 = "green4",
+  Purple1 = "purple1",
+  Purple2 = "purple2",
+  Purple3 = "purple3",
+  Purple4 = "purple4",
+  Aqua1 = "aqua1",
+  Aqua2 = "aqua2",
+  Aqua3 = "aqua3",
+  Aqua4 = "aqua4",
+
+  // Feedback
+  FBGreen1 = "fbGreen1",
+  FBGreen2 = "fbGreen2",
+  FBGreen3 = "fbGreen3",
+  FBRed1 = "fbRed1",
+  FBRed2 = "fbRed2",
+  FBRed3 = "fbRed3",
+  FBRed4 = "fbRed4",
+  FBOrage1 = "fbOrage1",
+  FBOrage2 = "fbOrage2",
+  FBYellow1 = "fbYellow1",
+  FBYellow2 = "fbYellow2",
+  FBYellow3 = "fbYellow3",
+  FBPurple1 = "fbPurple1",
+
+  // Neutrals
+  Neutral1 = "neutral1",
+  Neutral2 = "neutral2",
+  Neutral3 = "neutral3",
+  Neutral4 = "neutral4",
+  Neutral5 = "neutral5",
+  Neutral6 = "neutral6",
+  Neutral7 = "neutral7",
+  Neutral8 = "neutral8",
+  Neutral9 = "neutral9",
+  Neutral10 = "neutral10",
+  Neutral11 = "neutral11",
+
+  //No identificados
+  None1 = "none1",
+  None2 = "none2",
+  None3 = "none3",
+  None4 = "none4",
+  None5 = "none5",
+  None6 = "none6",
+  None7 = "none7",
+  None8 = "none8",
+}
+
+export const ColorHex: Record<`${Color}`, string> = {
+  // Primary — paleta teal de Rentiva (se conservan las claves "blueN"
+  // porque toda la app las consume como bg-light-blue4, text-light-blue1...)
+  [Color.Blue1]: "#0B3C3D",
+  [Color.Blue2]: "#14555A",
+  [Color.Blue3]: "#0F9B8E",
+  [Color.Blue4]: "#1E6F72",
+  [Color.Blue5]: "#2A8C8A",
+  [Color.Blue6]: "#9AD1C9",
+  [Color.Blue7]: "#CDEAE4",
+  [Color.Blue8]: "#EFF9F6",
+
+  //Secondary
+  [Color.Green1]: "#167F45",
+  [Color.Green2]: "#118C00",
+  [Color.Green3]: "#048185",
+  [Color.Green4]: "#EEFFF5",
+  [Color.Purple1]: "#885FFF",
+  [Color.Purple2]: "#9731E0",
+  [Color.Purple3]: "#D590FF",
+  [Color.Purple4]: "#F6F3FF",
+  [Color.Aqua1]: "#006E93",
+  [Color.Aqua2]: "#199E9E",
+  [Color.Aqua3]: "#46D9D9",
+  [Color.Aqua4]: "#C0EFEF",
+
+  //Feedback
+  [Color.FBGreen1]: "#0F8000",
+  [Color.FBGreen2]: "#16AA02",
+  [Color.FBGreen3]: "#D3EECF",
+  [Color.FBRed1]: "#D70404",
+  [Color.FBRed2]: "#F00505",
+  [Color.FBRed3]: "#CD3000",
+  [Color.FBRed4]: "#FEE7EF",
+  [Color.FBOrage1]: "#B84D00",
+  [Color.FBOrage2]: "#FF5A00",
+  [Color.FBYellow1]: "#F19100",
+  [Color.FBYellow2]: "#FFB800",
+  [Color.FBYellow3]: "#FFF9EB",
+  [Color.FBPurple1]: "#7C5CFF",
+
+  //Neutrals
+  [Color.Neutral1]: "#222222",
+  [Color.Neutral2]: "#3D3E40",
+  [Color.Neutral3]: "#54607F",
+  [Color.Neutral4]: "#747986",
+  [Color.Neutral5]: "#A6AAB4",
+  [Color.Neutral6]: "#CDD4E4",
+  [Color.Neutral7]: "#DFE3ED",
+  [Color.Neutral8]: "#F5F6FB",
+  [Color.Neutral9]: "#FDFDFD",
+  [Color.Neutral10]: "#ECEEEF",
+  [Color.Neutral11]: "#F3F4F6",
+
+  //No identificados
+  [Color.None1]: "#F5F5F5",
+  [Color.None2]: "#1E293B",
+  [Color.None3]: "#E3E9F3",
+  [Color.None4]: "#CBCBCB",
+  [Color.None5]: "#191C1D",
+  [Color.None6]: "#F5F6FC",
+  [Color.None7]: "#1C1B1F",
+  [Color.None8]: "#1B1B1B0",
+} as const;
+
+export const ColorHexDark: Record<`${Color}`, string> = {
+  // Primary — paleta teal de Rentiva
+  [Color.Blue1]: "#0B3C3D",
+  [Color.Blue2]: "#1E6F72",
+  [Color.Blue3]: "#0F9B8E",
+  [Color.Blue4]: "#1E6F72",
+  [Color.Blue5]: "#2A8C8A",
+  [Color.Blue6]: "#9AD1C9",
+  [Color.Blue7]: "#CDEAE4",
+  [Color.Blue8]: "#EFF9F6",
+
+  //Secondary
+  [Color.Green1]: "#167F45",
+  [Color.Green2]: "#118C00",
+  [Color.Green3]: "#048185",
+  [Color.Green4]: "#EEFFF5",
+  [Color.Purple1]: "#885FFF",
+  [Color.Purple2]: "#9731E0",
+  [Color.Purple3]: "#D590FF",
+  [Color.Purple4]: "#F6F3FF",
+  [Color.Aqua1]: "#006E93",
+  [Color.Aqua2]: "#199E9E",
+  [Color.Aqua3]: "#46D9D9",
+  [Color.Aqua4]: "#C0EFEF",
+
+  //Feedback
+  [Color.FBGreen1]: "#0F8000",
+  [Color.FBGreen2]: "#16AA02",
+  [Color.FBGreen3]: "#D3EECF",
+  [Color.FBRed1]: "#D70404",
+  [Color.FBRed2]: "#F00505",
+  [Color.FBRed3]: "#CD3000",
+  [Color.FBRed4]: "#FEE7EF",
+  [Color.FBOrage1]: "#B84D00",
+  [Color.FBOrage2]: "#FF5A00",
+  [Color.FBYellow1]: "#F19100",
+  [Color.FBYellow2]: "#FFB800",
+  [Color.FBYellow3]: "#FFF9EB",
+  [Color.FBPurple1]: "#7C5CFF",
+
+  //Neutrals
+  [Color.Neutral1]: "#222222",
+  [Color.Neutral2]: "#3D3E40",
+  [Color.Neutral3]: "#54607F",
+  [Color.Neutral4]: "#747986",
+  [Color.Neutral5]: "#A6AAB4",
+  [Color.Neutral6]: "#CDD4E4",
+  [Color.Neutral7]: "#DFE3ED",
+  [Color.Neutral8]: "#F5F6FB",
+  [Color.Neutral9]: "#FDFDFD",
+  [Color.Neutral10]: "#ECEEEF",
+  [Color.Neutral11]: "#F3F4F6",
+  //No identificados
+  [Color.None1]: "#F5F5F5",
+  [Color.None2]: "#1E293B",
+  [Color.None3]: "#E3E9F3",
+  [Color.None4]: "#CBCBCB",
+  [Color.None5]: "#191C1D",
+  [Color.None6]: "#F5F6FC",
+  [Color.None7]: "#1C1B1F",
+  [Color.None8]: "#1B1B1B0",
+} as const;
+
+export type EnumType<T extends string> = T | `${T}`;

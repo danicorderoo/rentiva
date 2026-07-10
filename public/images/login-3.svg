@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A8C8A"/>
+      <stop offset="1" stop-color="#0B3C3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg3)"/>
+  <circle cx="760" cy="980" r="300" fill="#9AD1C9" opacity="0.1"/>
+  <g transform="translate(280,320)" opacity="0.95">
+    <rect x="0" y="0" width="340" height="420" rx="18" fill="#EFF9F6" opacity="0.16"/>
+    <rect x="36" y="48" width="180" height="22" rx="8" fill="#EFF9F6" opacity="0.55"/>
+    <rect x="36" y="104" width="268" height="14" rx="6" fill="#EFF9F6" opacity="0.35"/>
+    <rect x="36" y="136" width="268" height="14" rx="6" fill="#EFF9F6" opacity="0.35"/>
+    <rect x="36" y="168" width="190" height="14" rx="6" fill="#EFF9F6" opacity="0.35"/>
+    <rect x="36" y="230" width="268" height="14" rx="6" fill="#EFF9F6" opacity="0.25"/>
+    <rect x="36" y="262" width="268" height="14" rx="6" fill="#EFF9F6" opacity="0.25"/>
+    <g transform="translate(210,300)">
+      <circle cx="46" cy="46" r="46" fill="#5FB3AC" opacity="0.9"/>
+      <path d="M26 48 L41 63 L68 32" fill="none" stroke="#0B3C3D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="450" y="840" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#EFF9F6">Firma digital y expediente</text>
+  <text x="450" y="900" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#CDEAE4">Contratos, investigación y pólizas sin papeleo</text>
+</svg>

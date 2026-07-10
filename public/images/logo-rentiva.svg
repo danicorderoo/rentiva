@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="140" viewBox="0 0 560 140">
+  <!-- Isotipo: casa/escudo con marca de verificación -->
+  <g>
+    <path d="M70 14 L122 44 V96 C122 112 100 124 70 130 C40 124 18 112 18 96 V44 Z" fill="#0B3C3D"/>
+    <path d="M70 26 L110 49 V94 C110 105 93 114 70 119 C47 114 30 105 30 94 V49 Z" fill="#2A8C8A"/>
+    <path d="M48 74 L64 90 L94 58" fill="none" stroke="#EFF9F6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="150" y="92" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="64" letter-spacing="1" fill="#0B3C3D">rentiva</text>
+  <circle cx="416" cy="88" r="6" fill="#2A8C8A"/>
+</svg>
