@@ -561,28 +561,18 @@ const FinanceOwner = () => {
         fullSteps={[
           {
             id: "1",
+            // ModalCustom ya renderiza su propia X de cierre en el header
             header: (
-              <div className="flex justify-between items-center gap-2 w-full">
-                <div className="flex gap-2">
-                  <Icon
-                    icon="material-symbols:page-info-outline-rounded"
-                    width="24"
-                    height="24"
-                    className="text-light-neutral2"
-                  />
-                  <AtTypographic level="p" color="neutral2">
-                    Filtros
-                  </AtTypographic>
-                </div>
-                <div
-                  onClick={() => setShowModalFilter(false)}
-                  className="w-6 h-6 cursor-pointer"
-                >
-                  <Icon
-                    icon={"material-symbols:close-small-outline-rounded"}
-                    className="w-6 h-6"
-                  />
-                </div>
+              <div className="flex items-center gap-2 w-full">
+                <Icon
+                  icon="material-symbols:page-info-outline-rounded"
+                  width="24"
+                  height="24"
+                  className="text-light-neutral2"
+                />
+                <AtTypographic level="p" color="neutral2">
+                  Filtros
+                </AtTypographic>
               </div>
             ),
             body: (
