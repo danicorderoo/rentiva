@@ -45,13 +45,20 @@ function CardTutorialDownload({
       <CardBody className="p-5">
         <div className="flex justify-between items-start mb-2">
           <div>
-            <AtTypographic level="h3" className={`${color} mb-1`}>{tag}</AtTypographic>
-            <AtTypographic level="h2" color="neutral1">
+            <AtTypographic
+              level="text-1-semibold"
+              className={`${color} block mb-1`}
+            >
+              {tag}
+            </AtTypographic>
+            <AtTypographic level="h5" color="neutral1" className="leading-snug">
               {title}
             </AtTypographic>
           </div>
         </div>
-        <AtTypographic level="p" color="neutral4">{text}</AtTypographic>
+        <AtTypographic level="text-1" color="neutral4">
+          {text}
+        </AtTypographic>
       </CardBody>
     </Card>
   );
