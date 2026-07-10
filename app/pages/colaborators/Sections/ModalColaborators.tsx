@@ -165,7 +165,12 @@ const ModalColaborators = ({
               </AtTypographic>
 
               <RadioGroup
-                className="flex justify-between items-center py-4 w-full"
+                className="py-4 w-full"
+                // El wrapper interno de HeroUI es quien acomoda los hijos:
+                // sin flex-nowrap las dos cards se van a dos líneas en el modal.
+                classNames={{
+                  wrapper: "flex flex-row flex-nowrap gap-4 w-full",
+                }}
                 orientation="horizontal"
                 value={selectedCard}
                 onValueChange={(value) => setSelectedCard(value as RoleCard)}
