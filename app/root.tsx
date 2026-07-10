@@ -16,6 +16,7 @@ import useInitApp from "./hooks/useInitApp";
 import { ToastProvider, addToast } from "@heroui/toast";
 import { HeroUIProvider } from "@heroui/system";
 import tailwindHref from "~/tailwind.css?url";
+import MobileBlocker from "~/components/MobileBlocker";
 
 export const meta: MetaFunction = () => [
   { charset: "utf-8" },
@@ -56,6 +57,7 @@ export default function App() {
         <Links />
       </head>
       <body>
+        <MobileBlocker />
         <HeroUIProvider>
           {client ? (
             <ApolloProvider client={client}>
