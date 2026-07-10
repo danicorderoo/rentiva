@@ -40,3 +40,6 @@ Thumbs.db
 # de test). Permitir explícitamente archivos/rutas de prospect.
 !**/*prospect*
 !**/*Prospect*
+
+# Metadatos generados por el preset de Vercel durante el build
+.vercel
